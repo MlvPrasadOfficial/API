@@ -1,0 +1,33 @@
+# Personal & Agent Rules
+GEMINI.md
+AGENTS.md
+.agents/
+.agent/
+_agents/
+_agent/
+
+# Environment & Secrets
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# ML Models & Large Data
+*.pkl
+*.joblib
+*.pt
+*.pth
+*.h5
+*.onnx
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
