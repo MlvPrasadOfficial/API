@@ -2,8 +2,8 @@
 
 | S.No | Phase | Topic | What to Learn | Priority | Status | Notes |
 |---:|---|---|---|---|---|---|
-| 1 | Foundations | Git | `clone`, `branch`, `commit`, `push`, `pull`, `merge`, PRs, `.gitignore` | High | [ ] Not Started | |
-| 2 | Core API | FastAPI Basics | Routes (`GET`, `POST`, `PUT`, `DELETE`), path/query params, Swagger UI (`/docs`) | High | [ ] Not Started | |
+| 1 | Foundations | Git | `clone`, `branch`, `commit`, `push`, `pull`, `merge`, PRs, `.gitignore` | High | [x] Done | Guide in `01 GIT/GIT_COMMANDS.md` |
+| 2 | Core API | FastAPI Basics | Routes (`GET`, `POST`, `PUT`, `DELETE`), path/query params, Swagger UI (`/docs`) | High | [~] In Progress | Scaffolded in `02 FASTAPI/main.py` |
 | 3 | Core API | Pydantic & Validation | Request/response schemas, type hints, validation errors | High | [ ] Not Started | |
 | 4 | Core API | Sync vs Async (`async`/`await`) | Event loop, I/O-bound vs CPU-bound, when to use `def` vs `async def` | High | [ ] Not Started | |
 | 5 | Core API | Logging & Error Handling | `HTTPException`, custom handlers, structured logging | Medium | [ ] Not Started | |

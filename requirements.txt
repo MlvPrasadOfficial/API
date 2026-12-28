@@ -1,0 +1,19 @@
+# Core API
+fastapi
+uvicorn[standard]
+pydantic
+pydantic-settings
+python-dotenv
+
+# Database
+sqlalchemy
+alembic
+
+# Auth & Security
+passlib[bcrypt]
+python-jose[cryptography]
+python-multipart
+
+# Testing & HTTP
+pytest
+httpx
